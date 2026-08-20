@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Student Registration</title>
+
+  <style>
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f4f7;
+
+      min-height: 100vh;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      width: 400px;
+      background: white;
+
+      padding: 35px;
+
+      border-radius: 12px;
+
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    }
+
+    .container h1 {
+      text-align: center;
+      color: #2c3e50;
+
+      font-size: 28px;
+
+      margin-bottom: 25px;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-group label {
+      display: block;
+
+      margin-bottom: 7px;
+
+      color: #333;
+
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .form-group input {
+      width: 100%;
+
+      padding: 12px 14px;
+
+      border: 1px solid #ccc;
+      border-radius: 6px;
+
+      font-size: 15px;
+
+      outline: none;
+
+      transition: 0.3s;
+    }
+
+    .form-group input:focus {
+      border-color: #3498db;
+
+      box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+    }
+
+    .form-group input::placeholder {
+      color: #999;
+    }
+
+    .register-btn {
+      width: 100%;
+
+      padding: 12px;
+
+      background: #3498db;
+      color: white;
+
+      border: none;
+      border-radius: 6px;
+
+      font-size: 16px;
+      font-weight: bold;
+
+      cursor: pointer;
+
+      transition: 0.3s;
+    }
+
+    .register-btn:hover {
+      background: #217dbb;
+    }
+
+    .login-link {
+      text-align: center;
+
+      margin-top: 20px;
+
+      font-size: 14px;
+
+      color: #555;
+    }
+
+    .login-link a {
+      color: #3498db;
+
+      text-decoration: none;
+
+      font-weight: bold;
+    }
+
+    .login-link a:hover {
+      text-decoration: underline;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>Student Registration</h1>
+
+  <form action="register" method="post">
+
+    <div class="form-group">
+      <label for="id">Student ID</label>
+
+      <input
+              type="number"
+              name="id"
+              id="id"
+              placeholder="Enter your ID"
+              required>
+    </div>
+
+
+    <div class="form-group">
+      <label for="username">Name</label>
+
+      <input
+              type="text"
+              name="username"
+              id="username"
+              placeholder="Enter your name"
+              required>
+    </div>
+
+
+    <div class="form-group">
+      <label for="email">Email</label>
+
+      <input
+              type="email"
+              name="email"
+              id="email"
+              placeholder="Enter your email"
+              required>
+    </div>
+
+
+    <div class="form-group">
+      <label for="regd">Registration Number</label>
+
+      <input
+              type="text"
+              name="regd"
+              id="regd"
+              placeholder="Enter your registration number"
+              required>
+    </div>
+
+
+    <div class="form-group">
+      <label for="password">Password</label>
+
+      <input
+              type="password"
+              name="password"
+              id="password"
+              placeholder="Enter your password"
+              required>
+    </div>
+
+
+    <button type="submit" class="register-btn">
+      Register
+    </button>
+
+  </form>
+
+
+  <div class="login-link">
+
+    Already have an account?
+
+    <a href="login.html">
+      Login here
+    </a>
+
+  </div>
+
+</div>
+
+</body>
+
+</html>
+

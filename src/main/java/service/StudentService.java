@@ -46,23 +46,48 @@ public class StudentService {
         return con;
     }
 
-    public boolean login(String email, String password) {
-        String sql= "select * from students where email = ? and password = ?";
+    public Student login(String email,String password){
+        String sql ="select * from students where email = ? and password = ?";
         try {
-            PreparedStatement ps = con.prepareStatement(sql);
+            PreparedStatement ps =con.prepareStatement(sql);
+            Student student=new Student();
             ps.setString(1,email);
             ps.setString(2,password);
 
-            ResultSet rs=ps.executeQuery();
-            if (rs.next()) {
-                return true;
-            }
+            ResultSet rs =ps.executeQuery();
 
+            if(rs.next()){
+                student.setId(rs.getInt(1));
+                student.setName(rs.getString(2));
+                student.setEmail(rs.getString(3));
+                student.setRegd(rs.getInt(4));
+                student.setPassword(rs.getString(5));
+                return student;
+            }else{
+                return null;
+            }
         } catch (SQLException e) {
             throw new RuntimeException(e);
         }
-        return false;
     }
+
+//    public boolean login(String email, String password) {
+//        String sql= "select * from students where email = ? and password = ?";
+//        try {
+//            PreparedStatement ps = con.prepareStatement(sql);
+//            ps.setString(1,email);
+//            ps.setString(2,password);
+//
+//            ResultSet rs=ps.executeQuery();
+//            if (rs.next()) {
+//                return true;
+//            }
+//
+//        } catch (SQLException e) {
+//            throw new RuntimeException(e);
+//        }
+//        return false;
+//    }
 }
 
 //prt.setInt(1, student.getId());
